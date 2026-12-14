@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #F5F3EE;
+  --color-soft-white: #FFFFFF;
+  --color-charcoal: #191A18;
+  --color-charcoal-light: #252724;
+  --color-beige: #D9D0C2;
+  --color-gold: #B69B72;
+  --color-gold-dark: #9B815A;
+  --color-muted: #6B6A65;
+
+  --font-heading: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F3EE;
+    color: #191A18;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #F5F3EE;
+    color: #191A18;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  ::selection {
+    background-color: #B69B72;
+    color: #FFFFFF;
+  }
+}
+
+/* Safe area utility for mobile sticky bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
